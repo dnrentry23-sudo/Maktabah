@@ -1,0 +1,99 @@
+/* ============================================
+   SISTEM INFORMASI PERPUSTAKAAN PESANTREN
+   Dark Mode Styles
+   ============================================ */
+
+/* Dark mode is handled via CSS variables in styles.css
+   This file provides additional dark mode specific styles */
+
+[data-theme="dark"] {
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+    
+    ::-webkit-scrollbar-track {
+        background: var(--bg-secondary);
+    }
+    
+    ::-webkit-scrollbar-thumb {
+        background: var(--border-color);
+        border-radius: 4px;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+        background: var(--text-tertiary);
+    }
+}
+
+/* Dark mode specific adjustments */
+[data-theme="dark"] .login-page {
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+}
+
+[data-theme="dark"] .error-message {
+    background-color: #450a0a;
+    border-color: #7f1d1d;
+    color: #fca5a5;
+}
+
+[data-theme="dark"] .status-badge.available {
+    background-color: #064e3b;
+    color: #6ee7b7;
+}
+
+[data-theme="dark"] .status-badge.borrowed {
+    background-color: #1e3a8a;
+    color: #93c5fd;
+}
+
+[data-theme="dark"] .status-badge.damaged {
+    background-color: #7f1d1d;
+    color: #fca5a5;
+}
+
+[data-theme="dark"] .status-badge.lost {
+    background-color: #78350f;
+    color: #fcd34d;
+}
+
+[data-theme="dark"] .status-badge.active {
+    background-color: #064e3b;
+    color: #6ee7b7;
+}
+
+[data-theme="dark"] .status-badge.inactive {
+    background-color: #7f1d1d;
+    color: #fca5a5;
+}
+
+[data-theme="dark"] .status-badge.pending {
+    background-color: #78350f;
+    color: #fcd34d;
+}
+
+[data-theme="dark"] .status-badge.overdue {
+    background-color: #7f1d1d;
+    color: #fca5a5;
+}
+
+/* Dark mode chart adjustments */
+[data-theme="dark"] canvas {
+    filter: brightness(0.9);
+}
+
+/* Dark mode input autofill */
+[data-theme="dark"] input:-webkit-autofill,
+[data-theme="dark"] input:-webkit-autofill:hover,
+[data-theme="dark"] input:-webkit-autofill:focus,
+[data-theme="dark"] input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px var(--bg-primary) inset !important;
+    -webkit-text-fill-color: var(--text-primary) !important;
+}
+
+/* Dark mode selection */
+[data-theme="dark"] ::selection {
+    background-color: var(--primary-color);
+    color: white;
+}
